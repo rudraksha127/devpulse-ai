@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 27 November 2026
+Last Updated: 28 November 2026
 
 ## 🧠 DSA Tip
-- Prefix Sum helps answer range queries efficiently.
+- Practice Binary Search on Answer.
 
 ## ☁️ AWS Tip
-- Use IAM Roles instead of Access Keys whenever possible.
+- CloudWatch helps monitor AWS resources.
 
 ## 🐍 Python Tip
-- Use pathlib instead of os.path.
+- Use list comprehensions for cleaner code.
 
 ## 🤖 AI Tip
-- Prompt engineering improves output quality.
+- Embeddings enable semantic search.
