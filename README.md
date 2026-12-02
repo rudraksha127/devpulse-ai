@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 30 November 2026
+Last Updated: 02 December 2026
 
 ## 🧠 DSA Tip
 - Prefix Sum helps answer range queries efficiently.
 
 ## ☁️ AWS Tip
-- Use Auto Scaling for high availability.
+- Lambda is serverless and event-driven.
 
 ## 🐍 Python Tip
-- Enumerate is better than manual indexing.
+- Use list comprehensions for cleaner code.
 
 ## 🤖 AI Tip
-- Embeddings enable semantic search.
+- Prompt engineering improves output quality.
