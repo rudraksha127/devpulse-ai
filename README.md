@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 05 December 2026
+Last Updated: 06 December 2026
 
 ## 🧠 DSA Tip
 - DFS and BFS are fundamental graph traversals.
 
 ## ☁️ AWS Tip
-- Use IAM Roles instead of Access Keys whenever possible.
+- CloudWatch helps monitor AWS resources.
 
 ## 🐍 Python Tip
-- Use zip() to iterate over multiple lists.
+- Virtual environments isolate dependencies.
 
 ## 🤖 AI Tip
-- Embeddings enable semantic search.
+- RAG improves factual accuracy of LLMs.
