@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 06 December 2026
+Last Updated: 07 December 2026
 
 ## 🧠 DSA Tip
-- DFS and BFS are fundamental graph traversals.
+- Sliding Window optimizes many O(n²) problems.
 
 ## ☁️ AWS Tip
-- CloudWatch helps monitor AWS resources.
+- Enable versioning on S3 buckets.
 
 ## 🐍 Python Tip
-- Virtual environments isolate dependencies.
+- Use zip() to iterate over multiple lists.
 
 ## 🤖 AI Tip
-- RAG improves factual accuracy of LLMs.
+- Embeddings enable semantic search.
