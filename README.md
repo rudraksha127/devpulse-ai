@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 08 December 2026
+Last Updated: 09 December 2026
 
 ## 🧠 DSA Tip
-- DFS and BFS are fundamental graph traversals.
+- Prefix Sum helps answer range queries efficiently.
 
 ## ☁️ AWS Tip
 - CloudWatch helps monitor AWS resources.
 
 ## 🐍 Python Tip
-- Use zip() to iterate over multiple lists.
+- Enumerate is better than manual indexing.
 
 ## 🤖 AI Tip
-- Prompt engineering improves output quality.
+- Agentic AI combines tools with reasoning.
