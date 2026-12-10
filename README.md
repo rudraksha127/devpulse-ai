@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 09 December 2026
+Last Updated: 10 December 2026
 
 ## 🧠 DSA Tip
-- Prefix Sum helps answer range queries efficiently.
+- Practice Binary Search on Answer.
 
 ## ☁️ AWS Tip
-- CloudWatch helps monitor AWS resources.
+- Lambda is serverless and event-driven.
 
 ## 🐍 Python Tip
-- Enumerate is better than manual indexing.
+- Use list comprehensions for cleaner code.
 
 ## 🤖 AI Tip
-- Agentic AI combines tools with reasoning.
+- Vector databases power modern AI retrieval.
