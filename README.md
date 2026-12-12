@@ -6,10 +6,10 @@ Last Updated: 12 December 2026
 - DFS and BFS are fundamental graph traversals.
 
 ## ☁️ AWS Tip
-- Lambda is serverless and event-driven.
+- Enable versioning on S3 buckets.
 
 ## 🐍 Python Tip
 - Use zip() to iterate over multiple lists.
 
 ## 🤖 AI Tip
-- Agentic AI combines tools with reasoning.
+- Embeddings enable semantic search.
