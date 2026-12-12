@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 10 December 2026
+Last Updated: 12 December 2026
 
 ## 🧠 DSA Tip
-- Practice Binary Search on Answer.
+- DFS and BFS are fundamental graph traversals.
 
 ## ☁️ AWS Tip
 - Lambda is serverless and event-driven.
 
 ## 🐍 Python Tip
-- Use list comprehensions for cleaner code.
+- Use zip() to iterate over multiple lists.
 
 ## 🤖 AI Tip
-- Vector databases power modern AI retrieval.
+- Agentic AI combines tools with reasoning.
