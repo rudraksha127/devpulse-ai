@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 12 December 2026
+Last Updated: 13 December 2026
 
 ## 🧠 DSA Tip
 - DFS and BFS are fundamental graph traversals.
 
 ## ☁️ AWS Tip
-- Enable versioning on S3 buckets.
+- Lambda is serverless and event-driven.
 
 ## 🐍 Python Tip
-- Use zip() to iterate over multiple lists.
+- Enumerate is better than manual indexing.
 
 ## 🤖 AI Tip
-- Embeddings enable semantic search.
+- Prompt engineering improves output quality.
