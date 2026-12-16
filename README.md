@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 15 December 2026
+Last Updated: 16 December 2026
 
 ## 🧠 DSA Tip
 - Prefix Sum helps answer range queries efficiently.
 
 ## ☁️ AWS Tip
-- CloudWatch helps monitor AWS resources.
+- Use Auto Scaling for high availability.
 
 ## 🐍 Python Tip
-- Use list comprehensions for cleaner code.
+- Use zip() to iterate over multiple lists.
 
 ## 🤖 AI Tip
 - Embeddings enable semantic search.
