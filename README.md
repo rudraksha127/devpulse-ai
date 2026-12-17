@@ -1,12 +1,12 @@
 # 📅 Daily Learning Log
 
-Last Updated: 16 December 2026
+Last Updated: 17 December 2026
 
 ## 🧠 DSA Tip
 - Two Pointers reduce unnecessary iterations.
 
 ## ☁️ AWS Tip
-- Use IAM Roles instead of Access Keys whenever possible.
+- Enable versioning on S3 buckets.
 
 ## 🐍 Python Tip
 - Enumerate is better than manual indexing.
