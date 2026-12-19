@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 18 December 2026
+Last Updated: 19 December 2026
 
 ## 🧠 DSA Tip
-- Sliding Window optimizes many O(n²) problems.
+- Two Pointers reduce unnecessary iterations.
 
 ## ☁️ AWS Tip
 - Use IAM Roles instead of Access Keys whenever possible.
 
 ## 🐍 Python Tip
-- Use pathlib instead of os.path.
+- Use zip() to iterate over multiple lists.
 
 ## 🤖 AI Tip
-- Embeddings enable semantic search.
+- Vector databases power modern AI retrieval.
