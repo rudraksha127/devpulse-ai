@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 21 December 2026
+Last Updated: 22 December 2026
 
 ## 🧠 DSA Tip
 - Sliding Window optimizes many O(n²) problems.
 
 ## ☁️ AWS Tip
-- Use Auto Scaling for high availability.
+- CloudWatch helps monitor AWS resources.
 
 ## 🐍 Python Tip
-- Enumerate is better than manual indexing.
+- Use zip() to iterate over multiple lists.
 
 ## 🤖 AI Tip
 - Vector databases power modern AI retrieval.
