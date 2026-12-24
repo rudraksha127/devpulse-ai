@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 23 December 2026
+Last Updated: 24 December 2026
 
 ## 🧠 DSA Tip
-- Prefix Sum helps answer range queries efficiently.
+- Two Pointers reduce unnecessary iterations.
 
 ## ☁️ AWS Tip
-- Use Auto Scaling for high availability.
+- Use IAM Roles instead of Access Keys whenever possible.
 
 ## 🐍 Python Tip
-- Enumerate is better than manual indexing.
+- Use pathlib instead of os.path.
 
 ## 🤖 AI Tip
-- RAG improves factual accuracy of LLMs.
+- Vector databases power modern AI retrieval.
