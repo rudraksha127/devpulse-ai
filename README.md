@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 27 December 2026
+Last Updated: 28 December 2026
 
 ## 🧠 DSA Tip
-- Practice Binary Search on Answer.
+- Two Pointers reduce unnecessary iterations.
 
 ## ☁️ AWS Tip
-- Lambda is serverless and event-driven.
+- Use IAM Roles instead of Access Keys whenever possible.
 
 ## 🐍 Python Tip
-- Use pathlib instead of os.path.
+- Virtual environments isolate dependencies.
 
 ## 🤖 AI Tip
-- Embeddings enable semantic search.
+- RAG improves factual accuracy of LLMs.
