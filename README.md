@@ -1,9 +1,9 @@
 # 📅 Daily Learning Log
 
-Last Updated: 28 December 2026
+Last Updated: 29 December 2026
 
 ## 🧠 DSA Tip
-- Two Pointers reduce unnecessary iterations.
+- Practice Binary Search on Answer.
 
 ## ☁️ AWS Tip
 - Use IAM Roles instead of Access Keys whenever possible.
