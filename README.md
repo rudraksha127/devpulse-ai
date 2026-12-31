@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 30 December 2026
+Last Updated: 31 December 2026
 
 ## 🧠 DSA Tip
-- Practice Binary Search on Answer.
+- Prefix Sum helps answer range queries efficiently.
 
 ## ☁️ AWS Tip
-- Lambda is serverless and event-driven.
+- Use IAM Roles instead of Access Keys whenever possible.
 
 ## 🐍 Python Tip
-- Use zip() to iterate over multiple lists.
+- Enumerate is better than manual indexing.
 
 ## 🤖 AI Tip
-- Embeddings enable semantic search.
+- Prompt engineering improves output quality.
