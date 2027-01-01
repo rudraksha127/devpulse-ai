@@ -1,15 +1,15 @@
 # 📅 Daily Learning Log
 
-Last Updated: 31 December 2026
+Last Updated: 01 January 2027
 
 ## 🧠 DSA Tip
 - Prefix Sum helps answer range queries efficiently.
 
 ## ☁️ AWS Tip
-- Use IAM Roles instead of Access Keys whenever possible.
+- Use Auto Scaling for high availability.
 
 ## 🐍 Python Tip
-- Enumerate is better than manual indexing.
+- Use list comprehensions for cleaner code.
 
 ## 🤖 AI Tip
-- Prompt engineering improves output quality.
+- Embeddings enable semantic search.
